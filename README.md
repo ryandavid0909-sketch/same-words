@@ -1,6 +1,6 @@
 # Same Words
 
-[Open the lesson](https://ryandavid0909-sketch.github.io/same-words/)
+Download [index.html](index.html) and open it in a browser to start.
 
 Two people could write the same sentence. How much would it tell you about what 300 striking workers wanted?
 
